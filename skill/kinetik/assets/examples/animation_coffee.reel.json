@@ -1,0 +1,217 @@
+{
+ "meta": {
+  "title": "coffee-test",
+  "mode": "animation",
+  "theme": "paper-grid",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "af_heart",
+  "speed": 1.08
+ },
+ "must_use": [
+  "assets/found/coffee.png"
+ ],
+ "captions": {
+  "style": "none"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "say": "Coffee doesn't give you energy.",
+   "layers": [
+    {
+     "type": "ring",
+     "y": 1190,
+     "w": 780,
+     "at": 0
+    },
+    {
+     "type": "image",
+     "asset": "assets/cut/cup.png",
+     "y": 1190,
+     "w": 610,
+     "at": 0.05,
+     "in": "drop",
+     "hold": "breathe"
+    },
+    {
+     "type": "text",
+     "text": "Coffee|_doesn't_",
+     "y": 420,
+     "size": 170,
+     "at": "@Coffee"
+    },
+    {
+     "type": "text",
+     "text": "give you *energy*",
+     "y": 660,
+     "size": 104,
+     "at": "@give",
+     "in": "mask-up"
+    }
+   ],
+   "punch": [
+    "@energy"
+   ]
+  },
+  {
+   "id": "block",
+   "say": "It blocks adenosine, the chemical that makes you feel sleepy.",
+   "transition": "shapes",
+   "camera": "pull",
+   "layers": [
+    {
+     "type": "text",
+     "text": "It *blocks*",
+     "y": 390,
+     "size": 170,
+     "at": "@blocks",
+     "in": "slam"
+    },
+    {
+     "type": "image",
+     "asset": "assets/cut/cup_sticker.png",
+     "x": 520,
+     "y": 960,
+     "w": 620,
+     "at": -0.25,
+     "in": "slide-left"
+    },
+    {
+     "type": "callout",
+     "text": "adenosine",
+     "x": 600,
+     "y": 860,
+     "dx": 170,
+     "dy": -210,
+     "at": "@adenosine"
+    },
+    {
+     "type": "text",
+     "text": "the chemical that|_makes you sleepy_",
+     "y": 1410,
+     "size": 92,
+     "at": "@chemical"
+    }
+   ]
+  },
+  {
+   "id": "half",
+   "say": "And about five hours later, half of it is still in your body.",
+   "transition": "whip",
+   "layers": [
+    {
+     "type": "text",
+     "text": "about",
+     "y": 400,
+     "size": 84,
+     "at": -0.1,
+     "in": "blur-letters"
+    },
+    {
+     "type": "counter",
+     "from": 0,
+     "to": 5,
+     "suffix": " hours",
+     "y": 560,
+     "size": 210,
+     "at": "@five-0.15",
+     "countDur": 0.5
+    },
+    {
+     "type": "text",
+     "text": "later",
+     "y": 740,
+     "size": 84,
+     "at": "@later",
+     "in": "blur-letters"
+    },
+    {
+     "type": "bars",
+     "y": 1190,
+     "w": 820,
+     "at": "@later+0.2",
+     "suffix": "%",
+     "items": [
+      {
+       "label": "When you drink it",
+       "value": 100
+      },
+      {
+       "label": "5 hours later",
+       "value": 50,
+       "hero": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "say": "So that four p.m. cup? Still working at nine.",
+   "transition": "tear",
+   "layers": [
+    {
+     "type": "pile",
+     "y": 700,
+     "w": 1000,
+     "floor": 760,
+     "at": -0.7,
+     "items": [
+      {
+       "asset": "assets/cut/cup_sticker.png",
+       "w": 330
+      },
+      {
+       "text": "4 PM",
+       "size": 90,
+       "color": "accent2"
+      },
+      {
+       "asset": "assets/cut/cup_sticker.png",
+       "w": 300
+      },
+      {
+       "text": "5 PM",
+       "color": "ink",
+       "size": 70
+      },
+      {
+       "text": "7 PM",
+       "size": 76
+      },
+      {
+       "asset": "assets/cut/cup_sticker.png",
+       "w": 280
+      },
+      {
+       "text": "9 PM",
+       "size": 100,
+       "color": "accent2"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "That _4 PM_ cup?",
+     "y": 430,
+     "size": 128,
+     "at": "@four"
+    },
+    {
+     "type": "text",
+     "text": "==Still working== at 9",
+     "y": 620,
+     "size": 96,
+     "at": "@Still",
+     "in": "mask-up"
+    }
+   ],
+   "punch": [
+    "@nine"
+   ]
+  }
+ ],
+ "_note": "Syntax example only. Do not copy its layout or pictures; plan every reel with plan.py."
+}

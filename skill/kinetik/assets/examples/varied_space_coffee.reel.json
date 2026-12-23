@@ -1,0 +1,304 @@
+{
+ "meta": {
+  "title": "space-coffee-variety",
+  "mode": "animation",
+  "theme": "paper-grid",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "am_michael",
+  "speed": 1.07,
+  "seed": 2026,
+  "themeAuto": true,
+  "themeOverrides": {
+   "accent": "#12A36B",
+   "accent2": "#161616",
+   "accent3": "#F29A12"
+  }
+ },
+ "must_use": [
+  "assets/found/astronaut.png"
+ ],
+ "captions": {
+  "style": "none",
+  "y": 1430,
+  "size": 84,
+  "emph": []
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "layout": "word-wall",
+   "say": "You can't pour coffee in space.",
+   "camera": "drift",
+   "layers": [
+    {
+     "type": "text",
+     "text": "You *can't*",
+     "y": 430,
+     "size": 220,
+     "at": 0,
+     "in": "elastic"
+    },
+    {
+     "type": "text",
+     "text": "pour coffee",
+     "y": 660,
+     "size": 96,
+     "at": "@pour",
+     "in": "elastic"
+    },
+    {
+     "type": "text",
+     "text": "==in space==",
+     "y": 870,
+     "size": 150,
+     "at": "@space",
+     "in": "elastic"
+    },
+    {
+     "type": "image",
+     "asset": "assets/cut/cup.png",
+     "x": 330,
+     "y": 1300,
+     "w": 420,
+     "rotate": -12,
+     "at": 0.05,
+     "in": "drop",
+     "hold": "float"
+    },
+    {
+     "type": "image",
+     "asset": "assets/found/astronaut.png",
+     "frame": "circle",
+     "x": 790,
+     "y": 1270,
+     "w": 340,
+     "at": "@space",
+     "in": "pop"
+    }
+   ]
+  },
+  {
+   "id": "blobs",
+   "layout": "orbit",
+   "say": "No gravity, so it floats away in blobs.",
+   "camera": "none",
+   "layers": [
+    {
+     "type": "text",
+     "text": "No *gravity*",
+     "y": 330,
+     "size": 150,
+     "at": "@gravity",
+     "in": "slam"
+    },
+    {
+     "type": "ring",
+     "y": 1020,
+     "w": 640,
+     "at": -0.2
+    },
+    {
+     "type": "image",
+     "asset": "assets/cut/blobs.png",
+     "y": 1020,
+     "w": 440,
+     "at": -0.2,
+     "in": "pop",
+     "hold": "breathe"
+    },
+    {
+     "type": "circletext",
+     "text": "it floats away in blobs",
+     "y": 1020,
+     "w": 900,
+     "size": 76,
+     "at": "@it"
+    }
+   ],
+   "punch": [
+    "@gravity"
+   ]
+  },
+  {
+   "id": "straw",
+   "layout": "diagonal",
+   "say": "So for years, astronauts drank it through a straw.",
+   "transition": "blur",
+   "layers": [
+    {
+     "type": "image",
+     "asset": "assets/cut/rocket.png",
+     "x": 300,
+     "y": 1220,
+     "w": 330,
+     "rotate": -28,
+     "at": -0.2,
+     "in": "blur",
+     "hold": "float"
+    },
+    {
+     "type": "text",
+     "text": "for *years*",
+     "x": 690,
+     "y": 470,
+     "size": 130,
+     "align": "right",
+     "at": "@years",
+     "in": "blur-letters"
+    },
+    {
+     "type": "text",
+     "text": "through|_a straw_",
+     "x": 720,
+     "y": 760,
+     "size": 110,
+     "align": "right",
+     "at": "@through",
+     "in": "blur-letters"
+    },
+    {
+     "type": "image",
+     "asset": "assets/found/moon.png",
+     "frame": "polaroid",
+     "x": 800,
+     "y": 1210,
+     "w": 330,
+     "rotate": 7,
+     "at": "@astronauts",
+     "in": "blur"
+    }
+   ]
+  },
+  {
+   "id": "cup",
+   "layout": "zoom-detail",
+   "say": "Then one astronaut folded a cup with a sharp corner.",
+   "transition": {
+    "type": "iris",
+    "x": 540,
+    "y": 1100
+   },
+   "camera": "none",
+   "layers": [
+    {
+     "type": "image",
+     "asset": "assets/cut/cup.png",
+     "x": 560,
+     "y": 1180,
+     "w": 1250,
+     "at": -0.2,
+     "in": "drop"
+    },
+    {
+     "type": "text",
+     "text": "a cup with a|*sharp corner*",
+     "y": 370,
+     "size": 120,
+     "at": "@cup",
+     "in": "elastic"
+    },
+    {
+     "type": "callout",
+     "text": "the corner",
+     "x": 330,
+     "y": 930,
+     "dx": 150,
+     "dy": -230,
+     "at": "@corner"
+    }
+   ]
+  },
+  {
+   "id": "year",
+   "layout": "number-hero",
+   "say": "He made it on the space station in 2008.",
+   "transition": "zoom",
+   "camera": "drift",
+   "layers": [
+    {
+     "type": "text",
+     "text": "on the space station",
+     "y": 520,
+     "size": 74,
+     "at": "@space",
+     "in": "mask-up"
+    },
+    {
+     "type": "counter",
+     "from": 1990,
+     "to": 2008,
+     "y": 790,
+     "size": 250,
+     "at": "@2008-0.2",
+     "countDur": 0.7
+    },
+    {
+     "type": "image",
+     "asset": "assets/cut/coins.png",
+     "x": 860,
+     "y": 1280,
+     "w": 360,
+     "rotate": 12,
+     "at": -0.2,
+     "in": "flip",
+     "hold": "breathe"
+    },
+    {
+     "type": "image",
+     "asset": "assets/found/clock_motion.png",
+     "frame": "card",
+     "x": 260,
+     "y": 1230,
+     "w": 330,
+     "rotate": -6,
+     "at": "@made",
+     "in": "flip"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "layout": "hero-center",
+   "say": "Now coffee works, even in orbit.",
+   "transition": "shapes",
+   "layers": [
+    {
+     "type": "image",
+     "asset": "assets/found/hubble_deep_field.jpg",
+     "frame": "circle",
+     "y": 1000,
+     "w": 700,
+     "at": -0.2,
+     "in": "pop"
+    },
+    {
+     "type": "image",
+     "asset": "assets/found/astronaut.png",
+     "frame": "circle",
+     "y": 1000,
+     "w": 420,
+     "at": "@coffee",
+     "in": "pop"
+    },
+    {
+     "type": "text",
+     "text": "coffee *works*",
+     "y": 420,
+     "size": 150,
+     "at": "@coffee",
+     "in": "blur-words"
+    },
+    {
+     "type": "text",
+     "text": "_even in orbit_",
+     "y": 1480,
+     "size": 110,
+     "at": "@even",
+     "in": "blur-words"
+    }
+   ]
+  }
+ ]
+}

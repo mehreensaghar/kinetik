@@ -1,0 +1,115 @@
+{
+ "meta": {
+  "title": "presenter-test",
+  "mode": "presenter",
+  "theme": "studio",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "must_use": [
+  "assets/clips/clock"
+ ],
+ "captions": {
+  "style": "pop",
+  "y": 1440,
+  "size": 92,
+  "emph": [
+   "seconds",
+   "hours"
+  ]
+ },
+ "scenes": [
+  {
+   "id": "behind",
+   "src": [
+    0.0,
+    1.98
+   ],
+   "captions": false,
+   "layers": [
+    {
+     "type": "presenter"
+    },
+    {
+     "type": "text",
+     "text": "CAPTIONS",
+     "y": 300,
+     "fit": 960,
+     "at": "@captions",
+     "in": "mask-up",
+     "color": "paper",
+     "weight": 900
+    },
+    {
+     "type": "presenter",
+     "cutout": true
+    },
+    {
+     "type": "text",
+     "text": "should take|you _seconds_",
+     "y": 1420,
+     "size": 120,
+     "at": "@should",
+     "in": "pop",
+     "color": "paper",
+     "glow": false
+    }
+   ],
+   "punch": [
+    "@seconds"
+   ]
+  },
+  {
+   "id": "circle",
+   "src": [
+    2.6,
+    4.8
+   ],
+   "transition": "zoom",
+   "background": "grid",
+   "layers": [
+    {
+     "type": "shape",
+     "y": 880,
+     "w": 720,
+     "at": -0.2,
+     "in": "pop"
+    },
+    {
+     "type": "circletext",
+     "text": "But somehow they take hours",
+     "y": 880,
+     "w": 1010,
+     "size": 84,
+     "at": 0,
+     "startAngle": -205,
+     "sweep": 230
+    },
+    {
+     "type": "presenter",
+     "cutout": true,
+     "w": 640,
+     "y": 900,
+     "at": -0.2,
+     "in": "rise",
+     "popout": {
+      "r": 360,
+      "y": 880
+     }
+    },
+    {
+     "type": "clip",
+     "name": "clock",
+     "x": 830,
+     "y": 1190,
+     "w": 210,
+     "at": "@hours",
+     "in": "pop"
+    }
+   ],
+   "captions": true
+  }
+ ],
+ "_note": "Syntax example only. Do not copy its layout or pictures; plan every reel with plan.py."
+}

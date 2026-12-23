@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+<style>
+.l{font:900 150px 'Helvetica Neue',Arial,sans-serif;letter-spacing:-6px;transform-box:fill-box;transform-origin:50% 100%;animation:pop 6s cubic-bezier(.34,1.7,.5,1) infinite;opacity:0}
+@keyframes pop{0%{opacity:0;transform:translateY(80px) scale(.3)}8%{opacity:1;transform:none}84%{opacity:1;transform:none}92%,100%{opacity:0;transform:translateY(-40px) scale(1.1)}}
+.b{animation:sweep 6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes sweep{0%{transform:translate(-700px,260px) rotate(-30deg)}50%{transform:translate(0,0) rotate(0)}100%{transform:translate(900px,-300px) rotate(40deg)}}
+.s{font:italic 700 34px Georgia,'Times New Roman',serif;fill:#F4F0E6;animation:fade 6s ease infinite;opacity:0}
+@keyframes fade{0%,14%{opacity:0;transform:translateY(14px)}22%,84%{opacity:1;transform:none}92%,100%{opacity:0}}
+.t{font:600 18px 'Courier New',monospace;fill:#8A8A8A;letter-spacing:3px}
+.ring{stroke-dasharray:12 9;animation:spin 18s linear infinite;transform-origin:1080px 110px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.g{animation:drift 8s linear infinite}@keyframes drift{to{transform:translate(0,-40px)}}
+</style>
+<defs><pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff10" stroke-width="2"/></pattern>
+<filter id="bl"><feGaussianBlur stdDeviation="30"/></filter><linearGradient id="e" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".7"/><stop offset=".25" stop-opacity="0"/><stop offset=".75" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".7"/></linearGradient></defs>
+<rect width="1200" height="420" fill="#111214"/><rect class="g" width="1200" height="480" fill="url(#p)"/>
+<g filter="url(#bl)" opacity=".85"><circle class="b" cx="300" cy="220" r="170" fill="#4A16A6"/><circle class="b" style="animation-delay:.15s" cx="760" cy="300" r="140" fill="#F29A12" opacity=".7"/></g>
+<circle class="ring" cx="1080" cy="110" r="62" fill="none" stroke="#F4F0E6" stroke-width="3"/>
+<text x="1080" y="118" text-anchor="middle" style="font:800 26px 'Helvetica Neue',Arial,sans-serif" fill="#F4F0E6">9:16</text>
+<text class="l" style="animation-delay:0.00s" x="150" y="250" fill="#F29A12">K</text><text class="l" style="animation-delay:0.12s" x="276" y="250" fill="#F4F0E6">I</text><text class="l" style="animation-delay:0.24s" x="340" y="250" fill="#F4F0E6">N</text><text class="l" style="animation-delay:0.36s" x="472" y="250" fill="#C8FF3E">E</text><text class="l" style="animation-delay:0.48s" x="588" y="250" fill="#F4F0E6">T</text><text class="l" style="animation-delay:0.60s" x="702" y="250" fill="#F4F0E6">I</text><text class="l" style="animation-delay:0.72s" x="766" y="250" fill="#F29A12">K</text>
+<text class="s" x="152" y="318">idea in, motion-graphics reel out.</text>
+<text class="t" x="152" y="380">A CLAUDE SKILL · SCRIPT · VOICE · CUTOUTS · ANIMATION · MP4</text>
+<rect width="1200" height="420" fill="url(#e)"/>
+</svg>
